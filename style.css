@@ -1,0 +1,305 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:#0f172a;
+
+}
+
+/* ==========================
+   ANIMATED BACKGROUND
+========================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+.circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(70px);
+
+    animation:float 8s ease-in-out infinite;
+
+}
+
+.one{
+
+    width:300px;
+    height:300px;
+
+    background:#2563eb;
+
+    top:-80px;
+    left:-60px;
+
+}
+
+.two{
+
+    width:350px;
+    height:350px;
+
+    background:#06b6d4;
+
+    right:-100px;
+    bottom:-80px;
+
+}
+
+.three{
+
+    width:220px;
+    height:220px;
+
+    background:#7c3aed;
+
+    top:45%;
+    left:45%;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-30px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================
+   CALCULATOR
+========================== */
+
+.calculator{
+
+    width:370px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:30px;
+
+    padding:25px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.45);
+
+}
+
+/* ==========================
+   DISPLAY
+========================== */
+
+.display{
+
+    margin-bottom:25px;
+
+}
+
+#history{
+
+    color:#94a3b8;
+
+    min-height:28px;
+
+    text-align:right;
+
+    font-size:16px;
+
+}
+
+#display{
+
+    width:100%;
+
+    border:none;
+
+    background:transparent;
+
+    color:white;
+
+    text-align:right;
+
+    font-size:46px;
+
+    outline:none;
+
+    margin-top:10px;
+
+}
+/* ==========================
+   BUTTONS
+========================== */
+
+.buttons{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+
+}
+
+button{
+
+    height:70px;
+
+    border:none;
+
+    border-radius:18px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    transition:.25s;
+
+    backdrop-filter:blur(10px);
+
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    background:rgba(255,255,255,.16);
+
+}
+
+button:active{
+
+    transform:scale(.95);
+
+}
+
+.operator{
+
+    background:#2563eb;
+
+}
+
+.operator:hover{
+
+    background:#3b82f6;
+
+    box-shadow:0 0 20px rgba(59,130,246,.5);
+
+}
+
+.special{
+
+    background:#334155;
+
+}
+
+.special:hover{
+
+    background:#475569;
+
+}
+
+.equal{
+
+    background:linear-gradient(135deg,#06b6d4,#2563eb);
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+.equal:hover{
+
+    box-shadow:
+    0 0 20px rgba(6,182,212,.5),
+    0 0 40px rgba(37,99,235,.4);
+
+}
+
+.zero{
+
+    grid-column:span 2;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:480px){
+
+.calculator{
+
+    width:95%;
+
+    padding:20px;
+
+}
+
+button{
+
+    height:60px;
+
+    font-size:20px;
+
+}
+
+#display{
+
+    font-size:36px;
+
+}
+
+}
